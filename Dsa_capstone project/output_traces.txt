@@ -1,0 +1,65 @@
+SMART DELIVERY ROUTE OPTIMIZATION SYSTEM
+SAMPLE OUTPUT TRACES
+
+1. PROGRAM START
+
+Welcome to Smart Delivery Route System.
+Main menu displayed successfully.
+
+2. DISPLAY LOCATIONS
+
+Depot
+A
+B
+C
+D
+E
+F
+
+3. SHORTEST ROUTE
+
+Starting Location: Depot
+Destination: F
+
+Shortest Route:
+Depot -> B -> C -> D -> F
+
+Total Distance: 10
+
+4. GREEDY DELIVERY SCHEDULE
+
+Starting Location: Depot
+
+The system selects the nearest reachable
+unvisited delivery location.
+
+The delivery schedule is displayed
+with total travel distance.
+
+5. INVALID INPUT
+
+Input: 15
+
+Output:
+Invalid choice. Try again.
+
+6. DISCONNECTED LOCATION
+
+Starting Location: Depot
+Destination: X
+
+Output:
+No route available.
+Locations are disconnected.
+
+7. PERFORMANCE ANALYSIS
+
+Graph sizes:
+10 locations
+50 locations
+100 locations
+200 locations
+
+Runtime is measured during program execution.
+
+END OF OUTPUT TRACES

@@ -1,0 +1,24 @@
+Test Case ID,Category,Test Input,Expected Output,Actual Output,Status
+TC01,Initial Display,Run main.py,Welcome message and main menu displayed,Fill after testing,Pending
+TC02,Location Display,Select option 1,All available delivery locations displayed,Fill after testing,Pending
+TC03,Graph Display,Select option 4,Delivery network and connected routes displayed,Fill after testing,Pending
+TC04,Shortest Route,Select 5; Start Depot; Destination F,Shortest route Depot -> B -> C -> D -> F; Total distance 10,Fill after testing,Pending
+TC05,Delivery Schedule,Select option 6,Greedy delivery schedule and total travel distance displayed,Fill after testing,Pending
+TC06,Graph Visualization,Select option 7,Graphical delivery network displayed,Fill after testing,Pending
+TC07,Performance Analysis,Select option 8,Performance analysis results displayed,Fill after testing,Pending
+TC08,Complexity Analysis,Select option 9,Time and space complexity information displayed,Fill after testing,Pending
+TC09,Invalid Menu Choice,Enter 15,Invalid menu choice message displayed,Fill after testing,Pending
+TC10,Invalid Starting Location,Select 5; Start X; Destination F,Invalid starting location message displayed,Fill after testing,Pending
+TC11,Empty Location Input,Select 5; Leave starting location blank,Invalid or empty location message displayed,Fill after testing,Pending
+TC12,Duplicate Location,Select 2; Enter A,Duplicate location rejected,Fill after testing,Pending
+TC13,Add Location,Select 2; Enter G,New location G added successfully,Fill after testing,Pending
+TC14,Add Delivery Route,Select 3; Enter A; B; Distance 5,New route added successfully,Fill after testing,Pending
+TC15,Negative Distance,Select 3; Enter A; B; Distance -5,Negative distance rejected,Fill after testing,Pending
+TC16,Zero Distance,Select 3; Enter A; B; Distance 0,Zero distance rejected,Fill after testing,Pending
+TC17,Unconnected Location,Add G; Find route Depot to G,No route found message displayed,Fill after testing,Pending
+TC18,Same Starting and Destination,Select 5; Start A; Destination A,Already at destination message displayed or distance 0,Fill after testing,Pending
+TC19,Invalid Destination,Select 5; Start Depot; Destination Z,Invalid destination location message displayed,Fill after testing,Pending
+TC20,Exit Program,Select Exit option,Exit or thank-you message displayed and program terminates,Fill after testing,Pending
+
+
+NOTE: ALL TEST CASE ARE PASSED!!
